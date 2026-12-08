@@ -29,7 +29,7 @@ export default function HomePage() {
 
       <main>
         <section className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:gap-14 sm:px-8 sm:py-20 lg:grid-cols-[1.2fr_0.8fr] lg:items-stretch lg:px-12 lg:py-28">
-          <div className="flex max-w-3xl -translate-y-[150px] flex-col justify-center">
+          <div className="flex max-w-3xl flex-col justify-center lg:-translate-y-[150px]">
             <p className="text-[10px] font-medium uppercase leading-5 tracking-[0.16em] text-[#9a805d] sm:text-xs sm:tracking-[0.3em]">Self-publish print and digital books, and reach millions of readers around the world on Amazon.</p>
             <h1 className="mt-5 font-serif text-4xl font-normal leading-[1.08] tracking-tight text-[#302e29] sm:mt-7 sm:text-6xl lg:text-7xl">
               Welcome to Kindle Direct Publishing.

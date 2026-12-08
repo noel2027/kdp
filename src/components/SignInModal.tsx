@@ -72,7 +72,7 @@ export function SignInModal({ open, onClose, router }: SignInModalProps) {
           <button
             type="button"
             onClick={onClose}
-            className="text-xl leading-none text-[#77736c] transition hover:text-[#302e29]"
+            className="inline-flex min-h-11 min-w-11 items-center justify-center text-xl leading-none text-[#77736c] transition hover:text-[#302e29] sm:min-h-0 sm:min-w-0"
             aria-label="Close sign in dialog"
           >
             ×
@@ -118,7 +118,7 @@ export function SignInModal({ open, onClose, router }: SignInModalProps) {
         </p>
 
         <details className="mt-4 border-t border-[#eceae5] pt-3">
-          <summary className="w-fit cursor-pointer text-sm text-[#4c4942] underline decoration-[#b8b4ab] underline-offset-4">
+          <summary className="inline-flex min-h-11 w-fit cursor-pointer items-center text-sm text-[#4c4942] underline decoration-[#b8b4ab] underline-offset-4 sm:min-h-0">
             Need help?
           </summary>
           <p className="mt-2 text-xs leading-5 text-[#706c64]">

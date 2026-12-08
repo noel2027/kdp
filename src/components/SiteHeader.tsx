@@ -29,7 +29,7 @@ export function SiteHeader() {
     <>
       <header className="border-b border-[#e7e4dc] bg-[#222e3e] text-[#e3e1dc]">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-4 sm:gap-4 sm:px-8 sm:py-5 lg:px-12">
-          <Link href="/" className="min-w-0 text-base font-medium leading-tight tracking-[0.06em] sm:text-lg sm:tracking-[0.08em]">
+          <Link href="/" className="inline-flex min-h-11 min-w-0 items-center text-base font-medium leading-tight tracking-[0.06em] sm:text-lg sm:tracking-[0.08em]">
             Kindle Direct Publishing
           </Link>
 
@@ -50,7 +50,7 @@ export function SiteHeader() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`inline-flex min-h-10 shrink-0 items-center whitespace-nowrap ${
+                  className={`inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center whitespace-nowrap sm:min-h-10 sm:min-w-0 sm:justify-start ${
                     isActive
                       ? "border-b border-[#858178] text-[#302e29]"
                       : "transition hover:text-[#302e29]"
