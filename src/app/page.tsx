@@ -28,8 +28,8 @@ export default function HomePage() {
       <SiteHeader />
 
       <main>
-        <section className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:gap-14 sm:px-8 sm:py-20 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:px-12 lg:py-28">
-          <div className="max-w-3xl">
+        <section className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:gap-14 sm:px-8 sm:py-20 lg:grid-cols-[1.2fr_0.8fr] lg:items-stretch lg:px-12 lg:py-28">
+          <div className="flex max-w-3xl -translate-y-[150px] flex-col justify-center">
             <p className="text-[10px] font-medium uppercase leading-5 tracking-[0.16em] text-[#9a805d] sm:text-xs sm:tracking-[0.3em]">Self-publish print and digital books, and reach millions of readers around the world on Amazon.</p>
             <h1 className="mt-5 font-serif text-4xl font-normal leading-[1.08] tracking-tight text-[#302e29] sm:mt-7 sm:text-6xl lg:text-7xl">
               Welcome to Kindle Direct Publishing.
@@ -50,18 +50,58 @@ export default function HomePage() {
             </div>
           </div>
 
-          <figure className="relative min-h-[220px] overflow-hidden bg-[#e6e2da] sm:min-h-[380px] lg:mb-2 lg:ml-8 lg:min-h-[430px]">
-            <Image
-              src="/images/about-publishing.jpg"
-              alt="Rows of books in a quiet library"
-              fill
-              priority
-              sizes="(max-width: 1024px) 100vw, 40vw"
-              className="object-cover saturate-75"
-            />
-            <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent px-4 pb-4 pt-14 text-white sm:px-6 sm:pb-6 sm:pt-20">
-              <p className="text-xs font-medium uppercase tracking-[0.24em]">The publishing overview</p>
-              <p className="mt-2 max-w-sm font-serif text-2xl">Books and account activity, brought into focus.</p>
+          <figure className="flex h-full min-w-0 flex-col lg:ml-8">
+            <div className="relative flex min-h-[270px] items-center justify-center sm:min-h-[330px] lg:min-h-[350px]">
+              <div className="relative aspect-square h-[250px] overflow-hidden rounded-full border-4 border-white bg-transparent shadow-[0_14px_34px_rgba(48,46,41,0.16)] sm:h-[300px] lg:h-[320px]">
+                <Image
+                  src="/images/linda-sumas-blatt.png"
+                  alt="Linda Sumas Blatt"
+                  fill
+                  priority
+                  sizes="(max-width: 640px) 250px, (max-width: 1024px) 300px, 320px"
+                  className="object-contain"
+                />
+              </div>
+              <p className="absolute left-1/2 top-0 -translate-x-1/2 whitespace-nowrap border border-[#d8d1c3] bg-[#fbfaf8] px-3 py-2 text-[9px] font-medium uppercase tracking-[0.22em] text-[#302e29] shadow-sm sm:left-2 sm:top-2 sm:translate-x-0 sm:text-[10px]">
+                Featured Author
+              </p>
+            </div>
+
+            <figcaption className="mt-5 flex flex-1 flex-col border-t border-[#d8d1c3] pt-5 sm:mt-6 sm:pt-6">
+              <p className="font-serif text-2xl leading-tight text-[#302e29] sm:text-3xl">Linda Sumas Blatt</p>
+              <p className="mt-3 max-w-xl text-sm leading-6 text-[#6e6b64] sm:text-[15px]">
+                Linda Sumas Blatt was born and raised in South Orange, New Jersey, and is the daughter of Greek immigrants. A proud mother and grandmother, she now calls Chatham, New Jersey, home. She shared twenty-nine years of marriage with her loving husband, Jim.
+                <br />
+                Through her storytelling, Linda shares meaningful experiences and heartwarming adventures that readers of all ages can enjoy.
+              </p>
+              <dl className="mt-4 grid gap-1 text-xs leading-5 text-[#77736c] sm:grid-cols-2">
+                <div>
+                  <dt className="font-medium uppercase tracking-[0.14em] text-[#9a805d]">Book</dt>
+                  <dd>Buzz Beau Blatt the Wonder Cat</dd>
+                </div>
+                <div>
+                  <dt className="font-medium uppercase tracking-[0.14em] text-[#9a805d]">Illustrator</dt>
+                  <dd>Olga Anagnostis</dd>
+                </div>
+              </dl>
+              <div className="mt-5 flex flex-col gap-3">
+                <a
+                  href="https://buzzbeauthewondercat.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center justify-center border border-[#9a805d] px-4 text-sm font-medium text-[#383630] transition hover:border-[#554a38] hover:bg-[#f1f0eb]"
+                >
+                  Visit Author&apos;s Website
+                </a>
+                <a
+                  href="https://www.amazon.com/dp/B0HS95C5GF"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center justify-center bg-[#302e29] px-4 text-sm font-medium text-white transition hover:bg-[#4a4841]"
+                >
+                  View Book on Amazon
+                </a>
+              </div>
             </figcaption>
           </figure>
         </section>
