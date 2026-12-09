@@ -16,6 +16,37 @@ export default function PublishPage() {
       <SiteHeader />
 
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-8 sm:py-12 lg:px-12">
+        <section
+          aria-label="Featured book showcase"
+          className="grid gap-8 border-b border-[#e6e2da] pb-10 pt-2 sm:gap-10 sm:pb-12 sm:pt-4 md:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)] md:items-center"
+        >
+          <figure className="mx-auto w-full max-w-[320px] md:justify-self-center">
+            <Image
+              src="/images/buzz-beau-blatt-front-cover-transparent.png"
+              alt="Cover of Buzz Beau Blatt the Wonder Cat by Linda Sumas Blatt, illustrated by Olga Anagnostis"
+              width={590}
+              height={765}
+              sizes="(max-width: 767px) min(85vw, 320px), 320px"
+              loading="eager"
+              unoptimized
+              className="h-auto w-full object-contain"
+            />
+          </figure>
+
+          <video
+            aria-label="Promotional trailer for Buzz Beau Blatt the Wonder Cat"
+            className="block aspect-video w-full bg-[#302e29]"
+            width={1920}
+            height={1080}
+            controls
+            playsInline
+            preload="metadata"
+          >
+            <source src="/images/buzz-beau-blatt-trailer.mp4" type="video/mp4" />
+            Your browser does not support HTML video. Please use a modern browser to watch this trailer.
+          </video>
+        </section>
+
         <section className="grid gap-6 border-b border-[#e6e2da] pb-8 pt-2 sm:gap-8 sm:pb-10 sm:pt-4 md:grid-cols-[1.05fr_0.95fr] md:items-center">
           <div>
             <p className="text-xs font-medium uppercase tracking-[0.28em] text-[#77736c]">Publish</p>
