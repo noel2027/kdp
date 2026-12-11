@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import { AudioPreviewPlayer } from "@/components/AudioPreviewPlayer";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 
@@ -101,6 +102,9 @@ export default function HomePage() {
                 >
                   View Book on Amazon
                 </a>
+              </div>
+              <div className="mt-4">
+                <AudioPreviewPlayer src="/images/audiobook-preview.mp3" />
               </div>
             </figcaption>
           </figure>
